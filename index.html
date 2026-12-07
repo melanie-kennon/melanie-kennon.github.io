@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Melanie Kennon — Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Melanie Kennon</h1>
+  <p class="tagline">IT Technical Support &amp; Python Developer — Eden, NC</p>
+  <p>Forsyth Tech student — almost finished with my Associate's degree in IT, Programming and Software Development — and I hold a Certificate in IT, Technical Support &amp; Service — HelpDesk (awarded May 3, 2024). I build real tools that help small businesses: dashboards, trackers, billing and booking systems. I am looking for independent / freelance project work first, then junior Python and QA/testing work, and remote help desk / tech support work last.</p>
+  <p class="contact">Email (preferred contact): <a href="mailto:Mkennon3@icloud.com">Mkennon3@icloud.com</a> &nbsp;|&nbsp; Eden, NC &nbsp;|&nbsp; Please email me with your project details — email keeps a clear record of everything we agree on</p>
+</header>
+
+<main>
+  <section>
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>Python</li><li>SQLite</li><li>Flask</li><li>Excel / openpyxl</li>
+      <li>Swift / SwiftUI</li><li>HTML / CSS</li><li>Help Desk Support</li>
+      <li>QA / Software Testing</li><li>Databases</li><li>GitHub</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <p>Every project below was built by me, run on my own MacBook, and tested. Photos are screenshots I took while running each one. Click a filter to narrow the list.</p>
+    <div class="filters">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="web">Web Apps</button>
+      <button data-filter="python">Python &amp; Excel</button>
+      <button data-filter="swift">Swift / iOS</button>
+    </div>
+
+    <div class="grid">
+
+      <article class="card" data-category="web python">
+        <div class="gallery">
+          <img src="images/invoice-dashboard.jpg" alt="Invoice and Billing System dashboard: total invoiced $3,206.98">
+          <img src="images/invoice-chart.jpg" alt="Invoice and Billing System chart of invoiced amounts by month and recent invoices">
+          <img src="images/invoice-invoices.jpg" alt="Invoice and Billing System invoices list with statuses and totals">
+        </div>
+        <div class="card-body">
+          <span class="badge">Web App — Flask</span>
+          <h3>1. Invoice &amp; Billing System</h3>
+          <p>A small business creates invoices for clients, tracks who has paid and who owes money, and downloads invoices as Excel or PDF.</p>
+          <p><strong>Tech:</strong> Python, Flask, SQLite, reportlab, openpyxl, Chart.js</p>
+          <p class="stats"><strong>Total invoiced $3,206.98</strong> · Paid $2,034.99 · Outstanding $1,171.99 · 6 clients, 12 invoices</p>
+          <p class="demo">Demo login: <code>demo@invoice.com</code> / <code>demo1234</code></p>
+          <p class="run">Run: <code>python3 -m pip install -r requirements.txt</code> then <code>python3 app.py</code>, open http://127.0.0.1:5000</p>
+          <p class="photo-note">Photos: clean screenshots of the dashboard, chart and invoices list, Dec 6, 2026.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="web python">
+        <div class="gallery">
+          <img src="images/appointment-dashboard.jpg" alt="Appointment Booking System dashboard: 12 appointments, $405.00 revenue">
+          <img src="images/appointment-services.jpg" alt="Appointment Booking System services list with durations and prices">
+          <img src="images/appointment-appointments.jpg" alt="Appointment Booking System appointments list with dates, customers and prices">
+        </div>
+        <div class="card-body">
+          <span class="badge">Web App — Flask</span>
+          <h3>2. Appointment Booking System</h3>
+          <p>For a salon, barber or repair shop: pick a service, pick a date and time, and book it. The same time slot cannot be booked twice.</p>
+          <p><strong>Tech:</strong> Python, Flask, SQLite, openpyxl, Chart.js</p>
+          <p class="stats"><strong>12 appointments · Revenue $405.00</strong> · Double-booking blocked (exact and overlapping slots) · 10/10 tests passed</p>
+          <p class="demo">Demo login: <code>demo@booking.com</code> / <code>demo1234</code></p>
+          <p class="run">Run: <code>python3 -m pip install -r requirements.txt</code> then <code>python3 app.py</code>, open http://127.0.0.1:5000</p>
+          <p class="photo-note">Photos: clean screenshots of the dashboard, services and appointments list, Dec 6, 2026.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="web python">
+        <div class="no-photo">Help Desk Ticket System</div>
+        <div class="card-body">
+          <span class="badge">Web App — Flask</span>
+          <h3>3. Help Desk Ticket System</h3>
+          <p>A web version of my CSC-221 Help Desk project: log in, create and assign tickets, change their status, search and filter, and see a dashboard with charts.</p>
+          <p><strong>Tech:</strong> Python, Flask, SQLite, openpyxl</p>
+          <p class="stats"><strong>14 tickets · 53 tests passed</strong></p>
+          <p class="demo">Demo login: <code>demo@helpdesk.com</code> / <code>demo1234</code></p>
+          <p class="run">Run: <code>python3 -m pip install -r requirements.txt</code> then <code>python3 app.py</code>, open http://127.0.0.1:5000</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="web python">
+        <div class="no-photo">Shop Dashboard with Login</div>
+        <div class="card-body">
+          <span class="badge">Web App — Flask</span>
+          <h3>4. Shop Dashboard with Login</h3>
+          <p>A small shop website with register and login, per-user products, customers and sales, dashboard charts, low-stock alerts, and Excel export.</p>
+          <p><strong>Tech:</strong> Python, Flask, SQLite, Chart.js, openpyxl</p>
+          <p class="stats"><strong>$626.82 in sales · 26 orders · 9 customers · 12 products</strong> · 36/36 tests passed</p>
+          <p class="demo">Demo login: <code>demo@shop.com</code> / <code>demo1234</code></p>
+          <p class="run">Run: <code>python3 -m pip install -r requirements.txt</code> then <code>python3 app.py</code>, open http://127.0.0.1:5000</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="web python">
+        <div class="no-photo">Small Business Dashboard</div>
+        <div class="card-body">
+          <span class="badge">Web App — Flask</span>
+          <h3>5. Small Business Dashboard</h3>
+          <p>A dashboard for a small business: total sales, orders, customers and products, sales by month and by category, low-stock alerts, and Excel export.</p>
+          <p><strong>Tech:</strong> Python, Flask, SQLite, Chart.js, openpyxl</p>
+          <p class="stats"><strong>$626.82 in sales · 26 orders · 9 customers · 12 products</strong></p>
+          <p class="run">Run: <code>python3 -m pip install -r requirements.txt</code> then <code>python3 app.py</code>, open http://127.0.0.1:5000</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="python">
+        <div class="gallery">
+          <img src="images/etl-summary.jpg" alt="ETL pipeline Excel report, Summary sheet: 27 clean rows, total sales $557.32">
+          <img src="images/etl-cleaned-sales.jpg" alt="ETL pipeline Excel report, Cleaned Sales sheet">
+          <img src="images/etl-weather.jpg" alt="ETL pipeline Excel report, Weather sheet with the Eden, NC forecast">
+        </div>
+        <div class="card-body">
+          <span class="badge">Python — Data</span>
+          <h3>6. ETL &amp; Reporting Pipeline</h3>
+          <p>Pulls live data from two free public APIs (weather and exchange rates) plus a messy local sales file, cleans it, saves it to a database, and builds Excel and PDF reports automatically.</p>
+          <p><strong>Tech:</strong> Python, pandas, requests, SQLite, openpyxl, reportlab</p>
+          <p class="stats"><strong>32 messy rows → 27 clean rows · Total sales $557.32</strong> · 86 items sold · Best seller: Pen Pack (27 sold)</p>
+          <p class="run">Run: <code>python3 -m pip install -r requirements.txt</code> then <code>python3 main.py</code> in PyCharm. Open <code>sales_report.xlsx</code> in Excel and <code>report.pdf</code>.</p>
+          <p class="photo-note">Photos: clean screenshots of the Summary, Cleaned Sales and Weather sheets in Excel, Dec 6, 2026.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="python">
+        <div class="no-photo">Inventory &amp; Sales Database</div>
+        <div class="card-body">
+          <span class="badge">Python — Database</span>
+          <h3>7. Inventory &amp; Sales Database</h3>
+          <p>Three linked tables for products, suppliers and sales. Add products, record sales with stock checks that block overselling, see low-stock alerts, and export a three-sheet Excel report.</p>
+          <p><strong>Tech:</strong> Python, SQLite, openpyxl</p>
+          <p class="stats"><strong>Total sales $295.58 · Inventory value $1,863.15</strong> · 12 products, 3 suppliers, 20 sales</p>
+          <p class="run">Run: <code>python3 -m pip install openpyxl</code> then <code>python3 main.py</code> in PyCharm. Type <code>cancel</code> at any prompt to go back to the menu.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="python">
+        <div class="gallery">
+          <img src="images/excel-budget.jpg" alt="Excel Budgeting and Variance Model, Budget sheet, total $263,900">
+          <img src="images/excel-actuals.jpg" alt="Excel Budgeting and Variance Model, Actuals sheet, total $266,200">
+          <img src="images/excel-variance.jpg" alt="Excel Budgeting and Variance Model, Variance sheet, total variance $2,300">
+        </div>
+        <div class="card-body">
+          <span class="badge">Excel — Formulas</span>
+          <h3>8. Excel Budgeting &amp; Variance Model</h3>
+          <p>A master workbook: budget and actual spending for 5 departments over 6 months, variance in dollars and percent, XLOOKUP and SUMIFS lookups, and a dashboard with charts. Formulas only — no VBA, so it works on a Mac.</p>
+          <p><strong>Tech:</strong> Excel, XLOOKUP, SUMIFS, PivotTable-ready tables, Python (openpyxl) to build it</p>
+          <p class="stats"><strong>Total budget $263,900 · Actual $266,200 · Variance +$2,300 (+0.87%)</strong></p>
+          <p class="run">Open <code>excel_budget_variance_model.xlsx</code> in Excel or Numbers (not PyCharm). Change a number and watch the totals update.</p>
+          <p class="photo-note">Photos: clean screenshots of the Budget, Actuals and Variance sheets in Excel, Dec 6, 2026. Excel asked to repair the file on first open; I clicked Yes and it opened fine.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="swift">
+        <img src="images/weather-dashboard-clean.jpg" alt="Swift Weather Dashboard app running in the iPhone simulator on my MacBook">
+        <div class="card-body">
+          <span class="badge">SwiftUI — iOS</span>
+          <h3>9. Swift Weather Dashboard</h3>
+          <p>An iPhone app that pulls live weather from a free public API: current weather and a 5-day forecast, city search, and offline caching so the last saved weather still shows with no internet.</p>
+          <p><strong>Tech:</strong> Swift, SwiftUI, SwiftData, Open-Meteo API (no key needed), async/await</p>
+          <p class="stats"><strong>Eden, NC: 64°F, light rain</strong> · 5-day forecast · 5 preset cities plus search</p>
+          <p class="run">Run: open <code>WeatherDashboard.xcodeproj</code> in Xcode, pick an iPhone simulator, press Run (Command + R).</p>
+          <p class="photo-note">Photo: a clean screenshot of the app running in the iPhone 17 Pro simulator, Dec 6, 2026.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="swift">
+        <div class="gallery">
+          <img src="images/expense-tracker-clean.jpg" alt="Swift Expense Tracker app running in the iPhone simulator on my MacBook">
+          <img src="images/expense-add.jpg" alt="Swift Expense Tracker Add Expense form in the iPhone simulator">
+        </div>
+        <div class="card-body">
+          <span class="badge">SwiftUI — iOS</span>
+          <h3>10. Swift Expense Tracker</h3>
+          <p>An iPhone app to track spending: add expenses by category, swipe to delete, see totals by category, and everything saves on the phone.</p>
+          <p><strong>Tech:</strong> Swift, SwiftUI, UserDefaults</p>
+          <p class="stats"><strong>Total spent $243.20</strong> · Food $60.70 · Transport $37.50 · Bills $127.00 · Fun $18.00</p>
+          <p class="run">Run: open <code>ExpenseTracker.xcodeproj</code> in Xcode, pick an iPhone simulator, press Run (Command + R).</p>
+          <p class="photo-note">Photos: clean screenshots of the main list and the Add Expense form in the iPhone 17 Pro simulator, Dec 6, 2026.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="python">
+        <div class="no-photo">Job Application Tracker</div>
+        <div class="card-body">
+          <span class="badge">Python — Database</span>
+          <h3>11. Job Application Tracker</h3>
+          <p>Tracks my own job search: company, job title, pay, type, status, date applied, follow-up date, link and notes. I use it for my real applications.</p>
+          <p><strong>Tech:</strong> Python, SQLite</p>
+          <p class="stats"><strong>7 real jobs tracked</strong> · DLN, Transcom and Penn Mutual applied; others marked Interested</p>
+          <p class="run">Run: <code>python3 presentation_tier.py</code> in PyCharm. Type <code>cancel</code> at any prompt to go back to the menu without saving.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="python">
+        <div class="no-photo">Excel Report Automator</div>
+        <div class="card-body">
+          <span class="badge">Python — Excel</span>
+          <h3>12. Excel Report Automator</h3>
+          <p>Cleans a messy Excel file: removes blank rows and duplicates, tidies up dates and categories, recalculates totals, and writes a clean report with a summary sheet.</p>
+          <p><strong>Tech:</strong> Python, openpyxl</p>
+          <p class="stats"><strong>32 rows in → 25 clean rows · Total sales $745.63</strong></p>
+          <p class="run">Run: <code>python3 main.py</code> in PyCharm. Open <code>clean_report.xlsx</code> in Excel (not PyCharm).</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>School Projects</h2>
+    <ul class="school-list">
+      <li><strong>Help Desk Tracking System</strong> — CSC-221 Project 1, Python + SQLite. A desktop help desk tracker with employees, tasks and reports. Submitted Dec 4, 2026.</li>
+      <li><strong>Online Phone Book</strong> — CSC-221 Module 6, Python + TCP sockets and threading. A server and client phone book that works over a network connection. Submitted Dec 4, 2026.</li>
+      <li><strong>Movie List Program</strong> — CSC-221 Module 5, Python + SQLite. Add, list and delete movies from a database. Submitted Dec 4, 2026.</li>
+      <li><strong>Game Character Clothing Design</strong> — Blender. Custom clothing made in Blender for game characters, including patches and lettering.</li>
+      <li><strong>3D Game Development</strong> — Python and Godot. A 3D game project built while learning game development.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Freelance Work</h2>
+    <p>I take freelance work on Fiverr (seller name: melanie_kennon). My newest work is also available as a service:</p>
+    <ul class="school-list">
+      <li><strong>Invoice &amp; Billing System</strong> — invoices for clients, paid / unpaid / overdue tracking, Excel and PDF invoices</li>
+      <li><strong>Appointment Booking System</strong> — services, time slots and bookings, with double-booking blocked</li>
+      <li><strong>Help Desk Ticket System</strong> — tickets, staff, customers, dashboard and Excel export</li>
+      <li><strong>ETL &amp; Reporting Pipeline</strong> — clean messy data, pull live data, and build Excel and PDF reports automatically</li>
+      <li><strong>Excel Budgeting &amp; Variance Model</strong> — budget vs. actual spending, variance, charts and lookups</li>
+      <li><strong>Swift iPhone Apps</strong> — expense tracking, and weather dashboards with live data and offline saving</li>
+      <li><strong>Small Python trackers with a database</strong>, <strong>small business dashboards and websites with login</strong>, and <strong>databases built from spreadsheets</strong></li>
+    </ul>
+    <p>I also do paid software testing — I am working toward my Testlio Manual Tester certification, with a certification run booked for Dec 11, 2026.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Melanie Kennon — Eden, NC — Email (preferred): <a href="mailto:Mkennon3@icloud.com">Mkennon3@icloud.com</a> — Phone available on request</p>
+  <p>Built December 2026. All projects were built and tested by me.</p>
+</footer>
+
+<script>
+  var buttons = document.querySelectorAll('.filters button');
+  var cards = document.querySelectorAll('.card');
+  buttons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      buttons.forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      cards.forEach(function (card) {
+        if (f === 'all' || card.getAttribute('data-category').indexOf(f) !== -1) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    });
+  });
+</script>
+</body>
+</html>
