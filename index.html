@@ -210,6 +210,136 @@
         </div>
       </article>
 
+      <article class="card" data-category="python">
+        <img src="images/excel-cleaning-summary.jpg" alt="Excel Data Cleaning Tool, Summary sheet, 30 rows in, 7 removed, 23 clean rows, grand total $1,386.18">
+        <div class="card-body">
+          <span class="badge">Python — Excel</span>
+          <h3>13. Excel Data Cleaning Tool</h3>
+          <p>Turns a messy sales CSV into a clean Excel report: removes blank rows and duplicates, tidies dates and categories, drops rows it cannot fix, recalculates every total, and writes a Cleaned Data sheet plus a Summary sheet with totals by product, category and month.</p>
+          <p><strong>Tech:</strong> Python, openpyxl</p>
+          <p class="stats"><strong>30 rows in → 23 clean rows · Grand total $1,386.18</strong> · 7 removed: 2 blank, 2 duplicates, 1 missing product, 2 bad quantity</p>
+          <p class="run">Run: <code>python3 main.py</code> in PyCharm Terminal. Open <code>clean_data_cleaning_report.xlsx</code> in Excel (not PyCharm).</p>
+          <p class="photo-note">Photo: my own screenshot of the Summary sheet in Excel, Dec 7, 2026.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="python">
+        <img src="images/flask-bug-fix-todos.jpg" alt="Flask Bug-Fix app, My To-Dos list logged in as demo@todo.com, 4 items, 2 done">
+        <div class="card-body">
+          <span class="badge">Python — Flask</span>
+          <h3>14. Flask Bug-Fix / Broken App Repair</h3>
+          <p>A Flask + SQLite to-do app with login that came in broken in 3 ways: nobody could log in, every user could see everyone else's to-dos, and adding an item crashed the app. I found all 3 bugs, fixed them, and added 10 tests so they cannot come back quietly. The broken version is kept for comparison, with every fix written up in BUGS_FIXED.md.</p>
+          <p><strong>Tech:</strong> Python, Flask, SQLite, hashed passwords</p>
+          <p class="stats"><strong>3 bugs fixed · 10/10 tests passing</strong> · Demo: demo@todo.com / demo1234</p>
+          <p class="run">Run: <code>python3 app.py</code> in PyCharm Terminal, then open <code>http://127.0.0.1:5000</code> in Safari. Stop it with Control + C in the Terminal.</p>
+          <p class="photo-note">Photo: my own screenshot of the to-do list in Safari, Dec 7, 2026.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="python">
+        <img src="images/automation-daily-summary.jpg" alt="Daily Sales Report Automator, Summary sheet, 3 files, 37 rows in, 30 clean rows, grand total $1,553.84">
+        <div class="card-body">
+          <span class="badge">Python — Automation</span>
+          <h3>15. Daily Sales Report Automator</h3>
+          <p>A Python script that does the boring daily job for a small shop: reads every new CSV in an inbox folder, cleans it, combines it into one Excel report with an All Sales sheet and a Summary sheet, and moves the processed files to a processed folder so it never does the same file twice. Run it again with an empty inbox and it just says there is nothing to do.</p>
+          <p><strong>Tech:</strong> Python, openpyxl</p>
+          <p class="stats"><strong>3 files · 37 rows in → 30 clean rows · Grand total $1,553.84</strong> · 6 blank/duplicate removed, 1 bad row skipped</p>
+          <p class="run">Run: <code>python3 main.py</code> in PyCharm Terminal. Open the report in <code>reports/</code> in Excel. Try <code>python3 main.py --dry-run</code> to see what it would do without writing anything.</p>
+          <p class="photo-note">Photo: my own screenshot of the Summary sheet in Excel, Dec 7, 2026.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="python">
+        <img src="images/ai-assistant-chat.jpg" alt="AI Assistant Website, chat box, question Do you offer delivery, answer pickup free and local delivery in Eden $5 on orders over $25">
+        <div class="card-body">
+          <span class="badge">Python — Flask</span>
+          <h3>16. AI Assistant Website — Maple Street Bakery</h3>
+          <p>A complete website for a fictional example bakery in Eden, NC, with a built-in assistant that answers customer questions instantly — hours, prices, delivery and booking. It is rule-based, not an AI API: it looks up answers in a local list, so there is no API key, no monthly fee and no internet needed, and it honestly says it does not know when a question is outside its list.</p>
+          <p><strong>Tech:</strong> Python, Flask</p>
+          <p class="stats"><strong>17/17 tests passing</strong> · Custom cake $45 / $65 / $95 · Delivery $5 in Eden on orders over $25</p>
+          <p class="run">Run: <code>python3 app.py</code> in PyCharm Terminal, then open <code>http://127.0.0.1:5000</code> in Safari. Stop it with Control + C in the Terminal.</p>
+          <p class="photo-note">Photo: my own screenshot of the assistant answering a delivery question, Dec 7, 2026. Maple Street Bakery is a fictional example business, not a real client.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="python">
+        <img src="images/qa-test-cases.jpg" alt="QA Test Pack, test cases spreadsheet, TC-01 to TC-05, Home Page, Navigation and Contact Form cases">
+        <div class="card-body">
+          <span class="badge">QA — Testing</span>
+          <h3>17. QA / User Testing Pack</h3>
+          <p>A ready-to-use manual testing pack for a small business website (the fictional Maple Street Bakery): a test plan, 24 test cases in Excel, a blank bug report template, 3 sample bug reports, and a pre-release checklist to tick off before a website goes live. The Actual Result, Status and Severity columns are left blank for the tester to fill in.</p>
+          <p><strong>Tech:</strong> Manual testing, Excel, Python (to build the spreadsheet)</p>
+          <p class="stats"><strong>24 test cases TC-01–TC-24</strong> · 3 sample bug reports · Home, navigation, contact and booking forms, prices, login, mobile layout</p>
+          <p class="run">Open <code>test_cases.xlsx</code> in Excel. Work through one row at a time, write what actually happened, and set Pass / Fail. Report anything wrong with <code>bug_report_template.md</code>.</p>
+          <p class="photo-note">Photo: my own screenshot of the test cases in Excel, Dec 7, 2026.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="python">
+        <img src="images/saas-mvp-dashboard.jpg" alt="TaskFlow SaaS MVP Demo, dashboard, Hi Demo User, Website redesign project with tasks">
+        <div class="card-body">
+          <span class="badge">Python — Flask</span>
+          <h3>18. SaaS App / MVP Demo — TaskFlow</h3>
+          <p>A demo subscription web app (MVP — minimum viable product): sign up, log in, see a dashboard, look at subscription plans, and use a project/task tracker inside the app. Each user only sees their own projects and tasks. <strong>Demo only — no real payments.</strong> The plan buttons say "Demo — no payment taken" and are disabled. There is no Stripe, no payment form, and no card details are ever asked for.</p>
+          <p><strong>Tech:</strong> Python, Flask, SQLite, hashed passwords</p>
+          <p class="stats"><strong>11/11 tests passing</strong> · Plans Starter $0 / Pro $15 / Team $40 (demo only) · Demo: demo@saas.com / demo1234</p>
+          <p class="run">Run: <code>python3 app.py</code> in PyCharm Terminal, then open <code>http://127.0.0.1:5000</code> in Safari. Stop it with Control + C in the Terminal.</p>
+          <p class="photo-note">Photo: my own screenshot of the dashboard in Safari, Dec 7, 2026.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="python">
+        <img src="images/premium-ai-saas-dashboard.jpg" alt="Premium AI SaaS Demo, assistant answering parking and hours questions for Maple and Main Coffee Shop">
+        <div class="card-body">
+          <span class="badge">Python — Flask</span>
+          <h3>19. Premium AI SaaS Demo</h3>
+          <p>A demo customer-support assistant for a fictional sample coffee shop, Maple &amp; Main Coffee Shop. It has accounts, a dashboard that counts your questions and shows recent ones, a chat-style assistant page, and a searchable knowledge base. <strong>Demo of the concept — not a production AI system.</strong> The assistant is rule-based and local: it matches keywords in a local list of 16 questions and answers. There is no RAG, no embeddings, no LLM, no API key, and no paid service. It works offline.</p>
+          <p><strong>Tech:</strong> Python, Flask, SQLite</p>
+          <p class="stats"><strong>23/23 tests passing</strong> · 16 Q&amp;A pairs · Demo: demo@aisaas.com / demo1234</p>
+          <p class="run">Run: <code>python3 app.py</code> in PyCharm Terminal, then open <code>http://127.0.0.1:5000</code> in Safari. Stop it with Control + C in the Terminal.</p>
+          <p class="photo-note">Photo: my own screenshot of the assistant answering questions, Dec 7, 2026. Maple &amp; Main Coffee Shop is a fictional example business, not a real client.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="python">
+        <img src="images/complex-full-stack-dashboard.jpg" alt="Complex Full-Stack Demo, dashboard, 12 tasks, 4 to do, 3 in progress, 5 done, Tasks by status chart and Tasks by month chart">
+        <div class="card-body">
+          <span class="badge">Python — Flask</span>
+          <h3>20. Complex Full-Stack Web App Demo</h3>
+          <p>A demo showing how the pieces of a full-stack web app fit together: accounts with admin and user roles, a dashboard with Chart.js charts, tasks you can add and change the status of, a JSON API, and simulated notifications. <strong>Demo — not a production system.</strong> No real payments, and no real email or text is ever sent — a "sent" notification is only written to a log in the app.</p>
+          <p><strong>Tech:</strong> Python, Flask, SQLite, Chart.js, JSON API</p>
+          <p class="stats"><strong>17/17 tests passing</strong> · 12 sample tasks · User: user@demo.com / demo1234 · Admin: admin@demo.com / admin1234</p>
+          <p class="run">Run: <code>python3 app.py</code> in PyCharm Terminal, then open <code>http://127.0.0.1:5000</code> in Safari. Stop it with Control + C in the Terminal.</p>
+          <p class="photo-note">Photo: my own screenshot of the dashboard as the demo user, Dec 7, 2026. The admin account has its own empty task list, and its Admin link shows in the top bar.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="python">
+        <img src="images/full-stack-website-home.jpg" alt="Full-Stack Custom Website Demo, Maple Street Bakery home page, Fresh bread, cakes and treats, baked every morning in Eden, NC">
+        <div class="card-body">
+          <span class="badge">Python — Flask</span>
+          <h3>21. Full-Stack Custom Website Demo</h3>
+          <p>A complete 5-page business website for a fictional example bakery, Maple Street Bakery in Eden, NC — Home, About, Services, Pricing and Contact — plus an admin inbox. A visitor fills in the contact form, the message is saved to SQLite, and the bakery owner logs in at /admin/login to read it and mark it as read. All pages share one base template and one navigation menu.</p>
+          <p><strong>Tech:</strong> Python, Flask, SQLite</p>
+          <p class="stats"><strong>11/11 tests passing</strong> · 5 pages + admin inbox · Admin: admin@demo.com / admin1234</p>
+          <p class="run">Run: <code>python3 app.py</code> in PyCharm Terminal, then open <code>http://127.0.0.1:5000</code> in Safari. Stop it with Control + C in the Terminal.</p>
+          <p class="photo-note">Photo: my own screenshot of the home page, Dec 7, 2026. I also tested the contact form — my test message from Max, "Can I place an order for 100 pieces for pickup in two days?", showed up in the Admin Inbox as 1 unread message. Maple Street Bakery is a fictional example business, not a real client.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="python">
+        <img src="images/brand-web-design-home.jpg" alt="Brand and Web Design Demo, Maple Street Bakery home page with logo, Fresh bread, cakes and pastries in Eden, NC, and Our colours palette swatches">
+        <div class="card-body">
+          <span class="badge">Python — Flask</span>
+          <h3>22. Brand &amp; Web Design Demo</h3>
+          <p>A brand pack + 5-page website for a fictional example bakery, Maple Street Bakery in Eden, NC. The pack has a full brand guide in <code>brand.md</code> — story, logo, colour palette, fonts, tone of voice and do/don't rules — and the website uses that brand on every page, with the same header, logo, colours, buttons and footer. The logo is built in HTML/CSS only: a round honey-orange badge with a wheat stalk, next to "Maple Street". No copied images, no stock logos.</p>
+          <p><strong>Tech:</strong> Python, Flask, SQLite</p>
+          <p class="stats"><strong>10/10 tests passing</strong> · Palette Warm Brown #7A4A21, Honey Orange #F2A65A, Sage Green #5B8C5A, Warm Cream #FFF8F0, Pale Peach #FDEBD0 · Fonts Playfair Display + Nunito</p>
+          <p class="run">Run: <code>python3 app.py</code> in PyCharm Terminal, then open <code>http://127.0.0.1:5000</code> in Safari. Stop it with Control + C in the Terminal.</p>
+          <p class="photo-note">Photo: my own screenshot of the home page, Dec 7, 2026, with the "Our colours" palette swatches below it. Maple Street Bakery is a fictional example brand, not a real client.</p>
+        </div>
+      </article>
+
     </div>
   </section>
 
